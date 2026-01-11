@@ -1,0 +1,103 @@
+/* name.css */
+
+.name-white {
+    color: black;
+}
+
+.name-red {
+    color: white;
+    background-color: #e30000;
+    padding: 4px 8px;
+    border-radius: 6px;
+}
+
+.name-orange {
+    color: rgb(107, 50, 0);
+    background-color: #ff7b00;
+    padding: 4px 8px;
+    border-radius: 6px;
+}
+
+.name-yellow {
+    color: rgb(213, 71, 0);
+    background-color: #ffee00;
+    padding: 4px 8px;
+    border-radius: 6px;
+}
+
+.name-green {
+    color: rgb(39, 110, 0);
+    background-color: #51ff00;
+    padding: 4px 8px;
+    border-radius: 6px;
+}
+
+.name-cyan {
+    color: rgb(0, 84, 57);
+    background-color: #00ffd9;
+    padding: 4px 8px;
+    border-radius: 6px;
+}
+
+.name-blue {
+    color: rgb(0, 49, 110);
+    background-color: #00aeff;
+    padding: 4px 8px;
+    border-radius: 6px;
+}
+
+.name-darkblue {
+    color: rgb(182, 215, 255);
+    background-color: #2b36ff;
+    padding: 4px 8px;
+    border-radius: 6px;
+}
+
+.name-purple {
+    color: rgb(244, 223, 255);
+    background-color: #7700ff;
+    padding: 4px 8px;
+    border-radius: 6px;
+}
+
+.name-magenta {
+    color: rgb(244, 223, 255);
+    background-color: #ff00ff;
+    padding: 4px 8px;
+    border-radius: 6px;
+}
+
+.name-pink {
+    color: rgb(255, 227, 246);
+    background-color: #ff0077;
+    padding: 4px 8px;
+    border-radius: 6px;
+}
+
+.name-black {
+    color: rgb(255, 255, 255);
+    background-color: #000000;
+    padding: 4px 8px;
+    border-radius: 6px;
+}
+
+.name-rainbow {
+    color: white;
+    background: linear-gradient(270deg,
+        #ff0000, #ff9900, #ffff00,
+        #33cc33, #3399ff, #9933ff, #ff3399, #ff0000);
+    background-size: 1500% 1500%;
+    animation: rainbow 5s linear infinite;
+
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+@keyframes rainbow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+

@@ -1,0 +1,58 @@
+.ticket-high {
+    position: relative;
+    background: linear-gradient(90deg, #fff8dc, #ffd700, #fff8dc);
+    background-size: 200% 100%;
+    animation: shineGold 3s linear infinite;
+    border: 2px solid #daa520;
+    color: #333;
+}
+  
+@keyframes shineGold {
+    0% {
+      background-position: 200% 0;
+    }
+    100% {
+      background-position: -200% 0;
+    }
+}
+
+.ticket-high a {
+    color: #4f2800 !important;
+    font-weight: bold;
+}
+
+.ticket-high a:hover {
+    color: #743a00 !important;
+}
+
+@keyframes redPulse {
+    0% {
+        background-color: #740000;
+    }
+    50% {
+        background-color: #da0000;
+    }
+    100% {
+        background-color: #740000;
+    }
+}
+  
+.ticket-bomb {
+    animation: redPulse 1.5s infinite;
+    color: white;
+}
+  
+.ticket-bomb a {
+    color: white;
+    font-weight: bold;
+}
+  
+.ticket-bomb a:hover {
+    color: #ffd6d6;
+}
+
+.ticket-bomb > .text-muted {
+    color: white !important;
+    font-weight: bold;
+}
+  

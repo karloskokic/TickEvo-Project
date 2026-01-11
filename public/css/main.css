@@ -1,0 +1,63 @@
+body {
+    background-image: url('index3.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 0;
+    transition: opacity 250ms ease-in;
+}
+
+body.loaded {
+    opacity: 1;
+}
+
+.sidebar {
+    background-color: rgba(255, 255, 255, 0.9);
+    height: 100vh;
+    padding: 2rem 1rem;
+    border-right: 2px solid #ddd;
+}
+
+.main-content {
+    padding: 2rem;
+}
+
+.coin-icon {
+    width: 25px;
+    height: 25px;
+    vertical-align: middle;
+}
+
+.badge-hover img {
+    transition: transform 0.2s ease;
+}
+
+.badge-hover img:hover {
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+.btn-info {
+    color: rgb(46, 65, 101) !important
+}
+
+.btn-warning {
+    color: rgb(127, 74, 0) !important
+}
+
+.token-display {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+#badge1,
+#badge2,
+#badge3,
+#badge4 {
+    transition: ease-in-out 0.3s;
+}
+
+#ticket-list {
+    margin: 3rem;
+}
